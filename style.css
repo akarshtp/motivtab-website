@@ -1,0 +1,158 @@
+/* ───────────────────── Base ───────────────────── */
+:root {
+    --bg-color: #f7f3eb;
+    --text-color: #17161b;
+    --accent-color: #cda366;
+    --btn-dark-bg: #111118;
+    --btn-dark-text: #ffffff;
+    --btn-light-border: #dcd4c8;
+    --btn-light-bg: transparent;
+    --font-serif: 'Charter', 'Bitstream Charter', 'Sitka Text', 'Cambria', Georgia, serif;
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: var(--font-serif);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* ───────────────────── Main Content ───────────────────── */
+.main-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 700px;
+    width: 100%;
+}
+
+.quote-icon {
+    font-family: var(--font-serif);
+    font-size: 4.5rem;
+    line-height: 1;
+    color: var(--accent-color);
+    margin: 0 0 10px 0;
+    font-style: italic;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 0 0 20px 0;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+}
+
+.description {
+    font-size: 1.35rem;
+    color: var(--text-color);
+    margin: 0 0 30px 0;
+    line-height: 1.5;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+.author {
+    font-size: 1.2rem;
+    color: var(--accent-color);
+    margin: 0 0 40px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.author::before {
+    content: "—";
+}
+
+/* ───────────────────── Buttons ───────────────────── */
+.button-group {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 14px 32px;
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--btn-dark-bg);
+    color: var(--btn-dark-text);
+    border: 1px solid var(--btn-dark-bg);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    background-color: #1a1a24;
+}
+
+.btn-secondary {
+    background-color: var(--btn-light-bg);
+    color: var(--text-color);
+    border: 1px solid var(--btn-light-border);
+}
+
+.btn-secondary:hover {
+    background-color: rgba(0, 0, 0, 0.03);
+    transform: translateY(-2px);
+}
+
+/* ───────────────────── Footer ───────────────────── */
+footer {
+    width: 100%;
+    margin-top: auto;
+    padding-top: 60px;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    color: #88827b;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+footer a {
+    color: #88827b;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+footer a:hover {
+    color: var(--text-color);
+}
+
+/* ───────────────────── Responsive ───────────────────── */
+@media (max-width: 600px) {
+    h1 { font-size: 2.2rem; }
+    .description { font-size: 1.15rem; }
+    .button-group { flex-direction: column; width: 100%; max-width: 280px; }
+    .btn { width: 100%; box-sizing: border-box; }
+}
